@@ -1,0 +1,40 @@
+   body {
+            background: linear-gradient(to right, #c94b4b, #4b134f);
+            padding: 60px;
+        }
+
+        .form-container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+.form-container .col-12:last-child {
+    display: flex;
+    justify-content: center;
+}
+
+.form-container button {
+    width: auto;           
+    padding: 10px 30px;    
+    margin-top: 15px;
+    border-radius: 8px;
+    background: #293d75;   
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-container button:hover {
+    background: #5b76d4;
+}
+
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
